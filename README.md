@@ -1,4 +1,4 @@
-# Scaling Biomedical RAG Systems
+# Biomedical RAG Scaling
 
 This repository contains the code, configuration files, processed evaluation
 datasets, corpus metadata, and experimental outputs associated with the paper:
