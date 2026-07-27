@@ -84,6 +84,18 @@ because of size and licensing constraints. Instead, the repository provides the
 configuration files, document identifiers, and processing utilities needed to
 reconstruct the retrieval pools used in the experiments.
 
+### Third-party datasets
+
+The external evaluation datasets distributed under `data/eval/` were obtained
+from the publicly released [MIRAGE benchmark](https://github.com/Teddy-XiongGZ/MIRAGE)
+and ultimately originate from their respective source datasets. The files were
+reformatted and, where necessary, adapted to the common evaluation schema used
+in this repository.
+
+The repository's MIT License applies only to the original code developed for
+this project. Third-party datasets remain subject to the terms and attribution
+requirements of their respective original sources.
+
 ## Corpora and Document Representations
 
 The experiments use two retrieval corpora:
