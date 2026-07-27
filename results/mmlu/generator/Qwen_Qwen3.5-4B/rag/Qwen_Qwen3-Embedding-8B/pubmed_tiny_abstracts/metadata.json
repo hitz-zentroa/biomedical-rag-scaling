@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "mode": "rag",
+  "dataset": "mmlu",
+  "accuracy": 0.7814508723599632,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": "{'energy': {'total_kwh': 0.07887371430782093, 'total_joules': 283945.37150815537, 'joules_per_query': 260.73955143081304, 'joules_per_token': 2.579961215978442}, 'emissions': {'total_kg_co2': 0.013727969975276234, 'mg_co2_per_query': 12.606033035148057, 'carbon_intensity_g_kwh': 174.05}, 'performance': {'tokens_total': 110058, 'tokens_input': 108969, 'tokens_output': 1089, 'tokens_per_sec': 195.6805352886591, 'latency_avg_sec': 0.516471200022315, 'experiment_duration_sec': 562.8944680459681}}"
+  },
+  "k": 5,
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "store_name": "pubmed_tiny_abstracts"
+}

@@ -1,0 +1,2 @@
+k_retrieval,k_context,micro_recall,macro_recall,mrr,hit_rate,ndcg
+100,5,0.99,0.99,0.9658333333333334,0.99,0.9719253606521631

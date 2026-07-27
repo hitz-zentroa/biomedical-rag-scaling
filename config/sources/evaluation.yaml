@@ -1,0 +1,16 @@
+llm_only:
+  enabled: true
+
+reranker:
+  model: "Qwen/Qwen3-Reranker-8B"
+  k_retrieval: 100
+  k_context: 5
+
+judge:
+  model:
+
+rag:
+  k: 5
+
+llm_rag:
+  context_llm: "Qwen/Qwen3-4B-Instruct-2507"

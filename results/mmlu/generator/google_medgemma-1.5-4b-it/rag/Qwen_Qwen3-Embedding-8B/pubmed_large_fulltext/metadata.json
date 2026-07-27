@@ -1,0 +1,13 @@
+{
+  "model": "google/medgemma-1.5-4b-it",
+  "mode": "rag",
+  "dataset": "mmlu",
+  "accuracy": 0.6078971533516988,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": "{'energy': {'total_kwh': 0.8094064666154024, 'total_joules': 2913863.2798154484, 'joules_per_query': 2675.7238565798425, 'joules_per_token': 13.8427124239444}, 'emissions': {'total_kg_co2': 0.1408771955144108, 'mg_co2_per_query': 129.36381589936713, 'carbon_intensity_g_kwh': 174.05}, 'performance': {'tokens_total': 210498, 'tokens_input': 105838, 'tokens_output': 104660, 'tokens_per_sec': 28.239842000942534, 'latency_avg_sec': 6.844753799747497, 'experiment_duration_sec': 7454.674706839025}}"
+  },
+  "k": 5,
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "store_name": "pubmed_large_fulltext"
+}

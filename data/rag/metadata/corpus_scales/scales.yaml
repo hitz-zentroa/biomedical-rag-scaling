@@ -1,0 +1,24 @@
+pubmed:
+  source: pubmed
+  id_type: PMID
+  nested: true
+  manifests:
+    control: pubmed_control_pmids.txt.gz
+    tiny: pubmed_tiny_pmids.txt.gz
+    small: pubmed_small_pmids.txt.gz
+    medium: pubmed_medium_pmids.txt.gz
+    large: pubmed_large_pmids.txt.gz
+    full: pubmed_full_pmids.txt.gz
+
+miriad:
+  source: miriad/miriad-4.4M
+  source_text_column: passage_text
+  id_type: md5(passage_text.strip())
+  deduplication: exact match on passage_text.strip()
+  nested: true
+  manifests:
+    control: miriad_control_md5_ids.txt.gz
+    tiny: miriad_tiny_md5_ids.txt.gz
+    small: miriad_small_md5_ids.txt.gz
+    medium: miriad_medium_md5_ids.txt.gz
+    large: miriad_large_md5_ids.txt.gz

@@ -1,0 +1,34 @@
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.3
+    container_name: elasticsearch
+    user: "50568:0"
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - bootstrap.memory_lock=true
+      - ES_JAVA_OPTS=-Xms30g -Xmx30g
+      - http.cors.enabled=true
+      - http.cors.allow-origin=http://localhost:9201
+    mem_limit: 128g
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    volumes:
+      - ${ES_RAG_DATA}:/usr/share/elasticsearch/data
+    ports:
+      - "9202:9200"
+
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.19.3
+    container_name: kibana
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+    ports:
+      - "5601:5601"
+    depends_on:
+      - elasticsearch

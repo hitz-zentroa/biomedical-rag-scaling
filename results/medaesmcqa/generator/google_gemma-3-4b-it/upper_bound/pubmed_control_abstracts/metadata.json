@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-3-4b-it",
+  "mode": "upper_bound",
+  "dataset": "medaesmcqa",
+  "accuracy": 0.925,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": null
+  },
+  "k": null,
+  "embedding_model": null
+}

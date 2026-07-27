@@ -1,0 +1,77 @@
+# Miriad Abstracts
+miriad_control_abstracts:
+  raw: "data/rag/corpora/miriad_control_abstracts/raw"
+  processed: "data/rag/corpora/miriad_control_abstracts/processed"
+  chunked: "data/rag/corpora/miriad_control_abstracts/chunked"
+
+miriad_tiny_abstracts:
+  raw: "data/rag/corpora/miriad_tiny_abstracts/raw"
+  processed: "data/rag/corpora/miriad_tiny_abstracts/processed"
+  chunked: "data/rag/corpora/miriad_tiny_abstracts/chunked"
+
+miriad_small_abstracts:
+  raw: "data/rag/corpora/miriad_small_abstracts/raw"
+  processed: "data/rag/corpora/miriad_small_abstracts/processed"
+  chunked: "data/rag/corpora/miriad_small_abstracts/chunked"
+
+miriad_medium_abstracts:
+  raw: "data/rag/corpora/miriad_medium_abstracts/raw"
+  processed: "data/rag/corpora/miriad_medium_abstracts/processed"
+  chunked: "data/rag/corpora/miriad_medium_abstracts/chunked"
+
+miriad_large_abstracts:
+  raw: "data/rag/corpora/miriad_large_abstracts/raw"
+  processed: "data/rag/corpora/miriad_large_abstracts/processed"
+  chunked: "data/rag/corpora/miriad_large_abstracts/chunked"
+
+# Miriad fulltext
+miriad_control_fulltext:
+  raw: "data/rag/corpora/miriad_control_fulltext/raw"
+  processed: "data/rag/corpora/miriad_control_fulltext/processed"
+  chunked: "data/rag/corpora/miriad_control_fulltext/chunked"
+
+miriad_tiny_fulltext:
+  raw: "data/rag/corpora/miriad_tiny_fulltext/raw"
+  processed: "data/rag/corpora/miriad_tiny_fulltext/processed"
+  chunked: "data/rag/corpora/miriad_tiny_fulltext/chunked"
+
+miriad_small_fulltext:
+  raw: "data/rag/corpora/miriad_small_fulltext/raw"
+  processed: "data/rag/corpora/miriad_small_fulltext/processed"
+  chunked: "data/rag/corpora/miriad_small_fulltext/chunked"
+
+miriad_medium_fulltext:
+  raw: "data/rag/corpora/miriad_medium_fulltext/raw"
+  processed: "data/rag/corpora/miriad_medium_fulltext/processed"
+  chunked: "data/rag/corpora/miriad_medium_fulltext/chunked"
+
+miriad_large_fulltext:
+  raw: "data/rag/corpora/miriad_large_fulltext/raw"
+  processed: "/gscratch6/users/asanchez/rag_test/data/rag/processed"
+  chunked: "data/rag/corpora/miriad_large_fulltext/chunked"
+
+# Miriad Tree RAG
+miriad_control_treerag:
+  raw: "data/rag/corpora/miriad_control_treerag/raw"
+  processed: "data/rag/corpora/miriad_control_treerag/processed"
+  chunked: "data/rag/corpora/miriad_control_treerag/chunked"
+
+miriad_tiny_treerag:
+  raw: "data/rag/corpora/miriad_tiny_treerag/raw"
+  processed: "data/rag/corpora/miriad_tiny_treerag/processed"
+  chunked: "data/rag/corpora/miriad_tiny_treerag/chunked"
+
+miriad_small_treerag:
+  raw: "data/rag/corpora/miriad_small_treerag/raw"
+  processed: "data/rag/corpora/miriad_small_treerag/processed"
+  chunked: "data/rag/corpora/miriad_small_treerag/chunked"
+
+miriad_medium_treerag:
+  raw: "data/rag/corpora/miriad_medium_treerag/raw"
+  processed: "data/rag/corpora/miriad_medium_treerag/processed"
+  chunked: "data/rag/corpora/miriad_medium_treerag/chunked"
+
+miriad_large_treerag:
+  raw: "data/rag/corpora/miriad_large_treerag/raw"
+  processed: "data/rag/corpora/miriad_large_treerag/processed"
+  chunked: "data/rag/corpora/miriad_large_treerag/chunked"

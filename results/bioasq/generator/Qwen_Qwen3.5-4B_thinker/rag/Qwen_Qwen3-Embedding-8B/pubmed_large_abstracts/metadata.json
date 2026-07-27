@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3.5-4B_thinker",
+  "mode": "rag",
+  "dataset": "bioasq",
+  "accuracy": 0.7572815533980582,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": "{'energy': {'total_kwh': 6.073172237686045, 'total_joules': 21863420.055669762, 'joules_per_query': 35377.70235545269, 'joules_per_token': 13.326015160798242}, 'emissions': {'total_kg_co2': 1.057035627969256, 'mg_co2_per_query': 1710.4136374907057, 'carbon_intensity_g_kwh': 174.04999999999998}, 'performance': {'tokens_total': 1640657, 'tokens_input': 13599, 'tokens_output': 1627058, 'tokens_per_sec': 30.886753552389003, 'latency_avg_sec': 85.95221201027367, 'experiment_duration_sec': 53121.32988247508}}"
+  },
+  "k": 5,
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "store_name": "pubmed_large_abstracts"
+}

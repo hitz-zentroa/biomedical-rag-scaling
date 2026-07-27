@@ -1,0 +1,13 @@
+{
+  "model": "google/gemma-3-4b-it",
+  "mode": "rag",
+  "dataset": "mmlu",
+  "accuracy": 0.6519742883379247,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": "{'energy': {'total_kwh': 1.0643724462997084, 'total_joules': 3831740.8066789503, 'joules_per_query': 3518.5865993378793, 'joules_per_token': 35.18457363071099}, 'emissions': {'total_kg_co2': 0.18525402427846427, 'mg_co2_per_query': 170.11388822632165, 'carbon_intensity_g_kwh': 174.05}, 'performance': {'tokens_total': 108904, 'tokens_input': 105838, 'tokens_output': 3066, 'tokens_per_sec': 12.67835787570936, 'latency_avg_sec': 7.887746510625055, 'experiment_duration_sec': 8590.215352413012}}"
+  },
+  "k": 5,
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "store_name": "pubmed_full_fulltext"
+}

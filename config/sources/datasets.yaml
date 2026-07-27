@@ -1,0 +1,33 @@
+medaesmcqa:
+  path: "data/eval/medaesqa/medaesmcqa_with_golds_public.json"
+  results: "results/medaesmcqa"
+
+miriad:
+  path: "data/eval/miriad/miriadmcqa_with_golds.json"
+  results: "results/miriad"
+miriad_dev:
+  path: "data/eval/miriad/dev/miriadmcqa_with_golds_dev.json"
+  results: "results/miriad_dev"
+miriad_test:
+  path: "data/eval/miriad/test/miriadmcqa_with_golds_test.json"
+  results: "results/miriad_test"
+
+medqa:
+  path: "data/eval/pubmed_test/medqa/medqa.json"
+  results: "results/medqa"
+
+medmcqa:
+  path: "data/eval/pubmed_test/medmcqa/medmcqa.json"
+  results: "results/medmcqa"
+
+pubmedqa:
+  path: "data/eval/pubmed_test/pubmedqa/pubmedqa.json"
+  results: "results/pubmedqa"
+
+bioasq:
+  path: "data/eval/pubmed_test/bioasq/bioasq.json"
+  results: "results/bioasq"
+
+mmlu:
+  path: "data/eval/pubmed_test/mmlu/mmlu.json"
+  results: "results/mmlu"

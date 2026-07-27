@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "mode": "upper_bound",
+  "dataset": "medaesmcqa",
+  "accuracy": 0.975,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": null
+  },
+  "k": null,
+  "embedding_model": null
+}

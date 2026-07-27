@@ -1,0 +1,11 @@
+bm25:
+  type: sparse
+  model: bm25
+
+bge:
+  type: dense
+  model: BAAI/bge-base-en-v1.5
+
+sota:
+  type: dense
+  model: Qwen/Qwen3-Embedding-8B

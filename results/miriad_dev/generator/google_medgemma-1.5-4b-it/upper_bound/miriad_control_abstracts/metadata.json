@@ -1,0 +1,12 @@
+{
+  "model": "google/medgemma-1.5-4b-it",
+  "mode": "upper_bound",
+  "dataset": "miriad_dev",
+  "accuracy": 0.77,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": null
+  },
+  "k": null,
+  "embedding_model": null
+}

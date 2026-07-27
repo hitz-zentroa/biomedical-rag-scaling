@@ -1,0 +1,44 @@
+pubmed_abstracts_scales:
+  - {name: "pubmed_control_abstracts", corpus: "pubmed_control"}
+  - {name: "pubmed_tiny_abstracts", corpus: "pubmed_tiny"}
+  - {name: "pubmed_small_abstracts", corpus: "pubmed_small"}
+  - {name: "pubmed_medium_abstracts", corpus: "pubmed_medium"}
+  - {name: "pubmed_large_abstracts", corpus: "pubmed_large"}
+  - {name: "pubmed_full_abstracts", corpus: "pubmed_full"}
+
+pubmed_fulltext_scales:
+  - {name: "pubmed_control_fulltext", corpus: "pubmed_control_fulltext"}
+  - {name: "pubmed_tiny_fulltext", corpus: "pubmed_tiny_fulltext"}
+  - {name: "pubmed_small_fulltext", corpus: "pubmed_small_fulltext"}
+  - {name: "pubmed_medium_fulltext", corpus: "pubmed_medium_fulltext"}
+  - {name: "pubmed_large_fulltext", corpus: "pubmed_large_fulltext"}
+  - {name: "pubmed_full_fulltext", corpus: "pubmed_full_fulltext"}
+
+pubmed_treerag_scales:
+  - {name: "pubmed_control_treerag", corpus: "pubmed_control_treerag"}
+  - {name: "pubmed_tiny_treerag", corpus: "pubmed_tiny_treerag"}
+  - {name: "pubmed_small_treerag", corpus: "pubmed_small_treerag"}
+  - {name: "pubmed_medium_treerag", corpus: "pubmed_medium_treerag"}
+  - {name: "pubmed_large_treerag", corpus: "pubmed_large_treerag"}
+  - {name: "pubmed_full_treerag", corpus: "pubmed_full_treerag"}
+
+miriad_abstracts_scales:
+  - {name: "miriad_control_abstracts", corpus: "miriad_control_abstracts"}
+  - {name: "miriad_tiny_abstracts", corpus: "miriad_tiny_abstracts"}
+  - {name: "miriad_small_abstracts", corpus: "miriad_small_abstracts"}
+  - {name: "miriad_medium_abstracts", corpus: "miriad_medium_abstracts"}
+  - {name: "miriad_large_abstracts", corpus: "miriad_large_abstracts"}
+
+miriad_fulltext_scales:
+  - {name: "miriad_control_fulltext", corpus: "miriad_control_fulltext"}
+  - {name: "miriad_tiny_fulltext", corpus: "miriad_tiny_fulltext"}
+  - {name: "miriad_small_fulltext", corpus: "miriad_small_fulltext"}
+  - {name: "miriad_medium_fulltext", corpus: "miriad_medium_fulltext"}
+  - {name: "miriad_large_fulltext", corpus: "miriad_large_fulltext"}
+
+miriad_treerag_scales:
+  - {name: "miriad_control_treerag", corpus: "miriad_control_treerag"}
+  - {name: "miriad_tiny_treerag", corpus: "miriad_tiny_treerag"}
+  - {name: "miriad_small_treerag", corpus: "miriad_small_treerag"}
+  - {name: "miriad_medium_treerag", corpus: "miriad_medium_treerag"}
+  - {name: "miriad_large_treerag", corpus: "miriad_large_treerag"}

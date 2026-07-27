@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "mode": "upper_bound",
+  "dataset": "miriad_dev",
+  "accuracy": 0.97,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": null
+  },
+  "k": null,
+  "embedding_model": null
+}

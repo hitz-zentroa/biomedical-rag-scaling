@@ -1,0 +1,32 @@
+{
+    "timestamp": "2026-05-01 03:26:49",
+    "experiment_info": {
+        "model": "qwen3_4B_miriad_fulltext_sota",
+        "dataset": "miriad_dev",
+        "store_name": "miriad_medium_fulltext",
+        "device": "cuda",
+        "backend": "elasticsearch",
+        "num_runs": 50,
+        "reranker": null,
+        "k_values": [
+            5,
+            100
+        ]
+    },
+    "environment_context": {
+        "location": {
+            "country": "Spain",
+            "region": "basque country"
+        },
+        "hardware": {
+            "cpu": "AMD EPYC 75F3 32-Core Processor",
+            "gpu": "8 x NVIDIA A100-SXM4-80GB",
+            "ram_gb": 50
+        },
+        "carbon_intensity_g_kwh": 174.05,
+        "provider": "",
+        "os": "Linux-4.18.0-553.97.1.el8_10.x86_64-x86_64-with-glibc2.28",
+        "energy_disaggregation_method": "not_applicable",
+        "energy_disaggregation_note": "No reranker — all energy attributed to retrieval."
+    }
+}

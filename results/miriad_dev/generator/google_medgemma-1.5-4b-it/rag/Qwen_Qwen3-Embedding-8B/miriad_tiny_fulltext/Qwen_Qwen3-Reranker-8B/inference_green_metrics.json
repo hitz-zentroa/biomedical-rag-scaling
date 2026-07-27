@@ -1,0 +1,21 @@
+{
+  "energy": {
+    "total_kwh": 0.237970549289303,
+    "total_joules": 856693.9774414909,
+    "joules_per_query": 4283.469887207454,
+    "joules_per_token": 9.572427565941393
+  },
+  "emissions": {
+    "total_kg_co2": 0.04141877410380319,
+    "mg_co2_per_query": 207.09387051901595,
+    "carbon_intensity_g_kwh": 174.05
+  },
+  "performance": {
+    "tokens_total": 89496,
+    "tokens_input": 70764,
+    "tokens_output": 18732,
+    "tokens_per_sec": 54.7526843325609,
+    "latency_avg_sec": 8.172749983947142,
+    "experiment_duration_sec": 1634.7997736119432
+  }
+}

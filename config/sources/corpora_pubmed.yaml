@@ -1,0 +1,92 @@
+# PubMed Abstracts
+pubmed_control:
+  raw: "data/rag/corpora/pubmed_control/raw"
+  processed: "data/rag/corpora/pubmed_control/processed"
+  chunked: "data/rag/corpora/pubmed_control/chunked"
+
+pubmed_tiny:
+  raw: "data/rag/corpora/pubmed_tiny/raw"
+  processed: "data/rag/corpora/pubmed_tiny/processed"
+  chunked: "data/rag/corpora/pubmed_tiny/chunked"
+
+pubmed_small:
+  raw: "data/rag/corpora/pubmed_small/raw"
+  processed: "data/rag/corpora/pubmed_small/processed"
+  chunked: "data/rag/corpora/pubmed_small/chunked"
+
+pubmed_medium:
+  raw: "data/rag/corpora/pubmed_medium/raw"
+  processed: "data/rag/corpora/pubmed_medium/processed"
+  chunked: "data/rag/corpora/pubmed_medium/chunked"
+
+pubmed_large:
+  raw: "data/rag/corpora/pubmed_large/raw"
+  processed: "data/rag/corpora/pubmed_large/processed"
+  chunked: "data/rag/corpora/pubmed_large/chunked"
+
+pubmed_full:
+  raw: "data/rag/corpora/pubmed_full/raw"
+  processed: "data/rag/corpora/pubmed_full/processed"
+  chunked: "data/rag/corpora/pubmed_full/chunked"
+
+# PubMed Full Text
+pubmed_control_fulltext:
+  raw: "data/rag/corpora/pubmed_control_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_control_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_control_fulltext/chunked"
+
+pubmed_tiny_fulltext:
+  raw: "data/rag/corpora/pubmed_tiny_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_tiny_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_tiny_fulltext/chunked"
+
+pubmed_small_fulltext:
+  raw: "data/rag/corpora/pubmed_small_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_small_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_small_fulltext/chunked"
+
+pubmed_medium_fulltext:
+  raw: "data/rag/corpora/pubmed_medium_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_medium_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_medium_fulltext/chunked"
+
+pubmed_large_fulltext:
+  raw: "data/rag/corpora/pubmed_large_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_large_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_large_fulltext/chunked"
+
+pubmed_full_fulltext:
+  raw: "data/rag/corpora/pubmed_full_fulltext/raw"
+  processed: "data/rag/corpora/pubmed_full_fulltext/processed"
+  chunked: "data/rag/corpora/pubmed_full_fulltext/chunked"
+
+# PubMed Tree RAG
+pubmed_control_treerag:
+  raw: "data/rag/corpora/pubmed_control_treerag/raw"
+  processed: "data/rag/corpora/pubmed_control_treerag/processed"
+  chunked: "data/rag/corpora/pubmed_control_treerag/chunked"
+
+pubmed_tiny_treerag:
+  raw: "data/rag/corpora/pubmed_tiny_treerag/raw"
+  processed: "data/rag/corpora/pubmed_tiny_treerag/processed"
+  chunked: "data/rag/corpora/pubmed_tiny_treerag/chunked"
+
+pubmed_small_treerag:
+  raw: "data/rag/corpora/pubmed_small_treerag/raw"
+  processed: "data/rag/corpora/pubmed_small_treerag/processed"
+  chunked: "data/rag/corpora/pubmed_small_treerag/chunked"
+
+pubmed_medium_treerag:
+  raw: "data/rag/corpora/pubmed_medium_treerag/raw"
+  processed: "data/rag/corpora/pubmed_medium_treerag/processed"
+  chunked: "data/rag/corpora/pubmed_medium_treerag/chunked"
+
+pubmed_large_treerag:
+  raw: "data/rag/corpora/pubmed_large_treerag/raw"
+  processed: "data/rag/corpora/pubmed_large_treerag/processed"
+  chunked: "data/rag/corpora/pubmed_large_treerag/chunked"
+
+pubmed_full_treerag:
+  raw: "data/rag/corpora/pubmed_full_treerag/raw"
+  processed: "data/rag/corpora/pubmed_full_treerag/processed"
+  chunked: "/scratch/asanchez/pubmed_full_treerag/final/"

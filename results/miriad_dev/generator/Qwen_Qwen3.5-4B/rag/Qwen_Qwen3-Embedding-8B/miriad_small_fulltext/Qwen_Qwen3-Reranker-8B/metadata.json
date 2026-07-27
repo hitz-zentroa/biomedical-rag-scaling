@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "mode": "rag",
+  "dataset": "miriad_dev",
+  "accuracy": 1.0,
+  "files": {
+    "results": "results.json",
+    "inference_green_metrics": "{'energy': {'total_kwh': 0.15862900762235946, 'total_joules': 571064.4274404941, 'joules_per_query': 2855.3221372024705, 'joules_per_token': 7.541392787497941}, 'emissions': {'total_kg_co2': 0.027609378776671665, 'mg_co2_per_query': 138.0468938833583, 'carbon_intensity_g_kwh': 174.05}, 'performance': {'tokens_total': 75724, 'tokens_input': 75524, 'tokens_output': 200, 'tokens_per_sec': 83.51040753203715, 'latency_avg_sec': 4.533806158888037, 'experiment_duration_sec': 906.9344336689683}}"
+  },
+  "k_retrieval": 100,
+  "k_context": 5,
+  "reranker_model": "Qwen/Qwen3-Reranker-8B",
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "store_name": "miriad_small_fulltext"
+}
