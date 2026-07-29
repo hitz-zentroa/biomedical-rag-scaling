@@ -373,8 +373,4 @@ Processed evaluation data and experimental outputs are provided for research rep
 
 ## Citation
 
-If you use this repository, please cite:
-
-```bibtex
-TODO
-```
+The citation for the associated research article will be added once it becomes available.
