@@ -361,6 +361,14 @@ configuration files, or Elasticsearch-based workflow. They are kept for
 reference and reproducibility, but some of them may require updates before they
 can be run successfully.
 
+## License
+
+The source code, configuration files, and original documentation in this repository are released under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Datasets, model weights, biomedical corpora, and other third-party resources are not covered by the MIT License. They remain subject to their respective original licenses and terms of use.
+
+Processed evaluation data and experimental outputs are provided for research reproducibility. Users are responsible for verifying and complying with the licenses and usage conditions of the corresponding source datasets and models.
+
 ## Citation
 
 If you use this repository, please cite:
