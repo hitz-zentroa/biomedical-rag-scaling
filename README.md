@@ -52,8 +52,10 @@ The study evaluates:
 ├── reports/              # Generated tables and figures
 ├── scripts/              # Data preparation, indexing, evaluation, and reporting utilities
 ├── docker/               # Service configuration files
+├── .gitignore            # Files and directories excluded from version control
+├── LICENSE               # MIT License
 ├── requirements.txt      # Python dependencies
-└── README.md
+└── README.md             # Project documentation
 ```
 
 ## Data Availability
@@ -75,7 +77,7 @@ The main datasets used in the paper are:
 
 MedAESQA and MIRIAD were originally open-ended QA datasets. For this study, they
 were converted to the MCQA format used by the evaluation pipeline. The conversion
-was performed with the auxiliary QA to MCQA pipeline: [qa-to-mcqa](https://github.com/Yungel1/qa-to-mcqa.git).
+was performed with the auxiliary QA to MCQA pipeline: [qa-to-mcqa](https://github.com/hitz-zentroa/qa-to-mcqa).
 
 The converted files used in the experiments are stored under `data/eval/`.
 
