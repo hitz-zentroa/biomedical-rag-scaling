@@ -3,7 +3,7 @@
 This repository contains the code, configuration files, processed evaluation
 datasets, corpus metadata, and experimental outputs associated with the paper:
 
-> **Does Your Biomedical RAG Consider the Right Trade-offs? A Large-Scale Study of Corpus Size, Document Representation, and Efficiency**
+> **Large-Scale Biomedical RAG: Corpus Scaling, Document Representation, and Efficiency Trade-offs**
 
 The project evaluates Retrieval-Augmented Generation (RAG) systems for
 biomedical multiple-choice question answering (MCQA), focusing on how corpus
