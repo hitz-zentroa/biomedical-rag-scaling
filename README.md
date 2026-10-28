@@ -129,7 +129,7 @@ The paper compares three document representations:
 | Representation | Description                                              |
 | -------------- | -------------------------------------------------------- |
 | Abstract       | One retrieval unit per abstract or pseudo-abstract       |
-| Full-text      | Fixed-size chunks with 1600 tokens and 200-token overlap |
+| Full-text      | Fixed-size chunks with 1600 characters and 200-character overlap |
 | TreeRAG        | Hierarchical retrieval units derived from long documents |
 
 For PubMed, abstracts are used directly for the abstract-level representation.
